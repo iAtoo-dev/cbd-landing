@@ -1,0 +1,23 @@
+packages:
+  "framer-motion": "For premium smooth scroll-reveal animations and interactive micro-interactions"
+  "clsx": "For composing CSS classes conditionally"
+  "tailwind-merge": "For merging Tailwind CSS classes without style conflicts"
+
+images:
+  - path: "artifacts/cbd-landing/public/images/hero-bg.png"
+    description: "Cinematic, moody, dark background with subtle glowing neon green particles, abstract glassmorphism shapes, and a very faint silhouette of cannabis leaves in the deep shadows. Luxury aesthetic."
+    aspect_ratio: "16:9"
+  - path: "artifacts/cbd-landing/public/images/amnesia-lemon.png"
+    description: "Ultra high resolution macro photography of a dense, premium CBD cannabis flower bud (Amnesia Lemon strain). Bright green and yellow hues, sparkling trichomes, floating on a pure dark green/black background. Cinematic rim lighting."
+    aspect_ratio: "1:1"
+  - path: "artifacts/cbd-landing/public/images/mango-kush.png"
+    description: "Ultra high resolution macro photography of a dense, premium CBD cannabis flower bud (Mango Kush strain). Dark green with vibrant orange pistils, sparkling trichomes, floating on a pure dark green/black background. Cinematic rim lighting."
+    aspect_ratio: "1:1"
+  - path: "artifacts/cbd-landing/public/images/gorilla-blue.png"
+    description: "Ultra high resolution macro photography of a dense, premium CBD cannabis flower bud (Gorilla Blue strain). Deep green with subtle violet and blue hues, heavy sparkling resin, floating on a pure dark green/black background. Cinematic rim lighting."
+    aspect_ratio: "1:1"
+
+notes:
+  - No backend is required for this purely frontend landing page.
+  - All call-to-actions navigate externally to a WhatsApp link.
+  - Using a dark, luxury "neon green" glassmorphism aesthetic tailored for a high-end CBD liquidation.
